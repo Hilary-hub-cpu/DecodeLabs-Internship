@@ -1,0 +1,79 @@
+# 🏢 DecodeLabs Internship — Projects
+
+> All projects built during my internship at **DecodeLabs**.  
+> From beginner scripts to real-world applications — one project at a time. 
+
+---
+
+## 👩🏽‍💻 About Me
+
+**Diallo Sonnabella Hilary**  
+First-year Software Engineering Student — IFRI, Abomey-Calavi  
+Intern at **DecodeLabs**
+
+[LinkedIn](https://www.linkedin.com/in/sonnabella-hilary-diallo-979637391]
+[GitHub](https://github.com/Hilary-hub-cpu)]
+
+## 📂 Projects
+
+### 01 — To-Do List CLI App
+> A command-line To-Do List built in Python.
+
+**Features:**
+- Add, view, and manage tasks
+- Input validation for wrong values and letters
+- Restart option after quitting — no need to relaunch manually
+
+**Tech:** Python 3 — No external libraries
+
+📁 [`/01-todo-list`](./01-todo-list)
+
+--
+
+### 02 — Project Name
+> Short description.
+
+**Features:**
+- Feature 1
+- Feature 2
+
+**Tech:** ...
+
+📁 [`/02-project-name`](./02-project-name)
+-->
+
+---
+
+## 🗂️ Repository Structure
+
+```
+DecodeLabs-Internship/
+│
+├── 01-todo-list/
+│   ├── Todolist.py
+│   └── README.md
+│
+├── 02-project-name/        ← next project
+│   ├── ...
+│   └── README.md
+│
+└── README.md               ← this file
+```
+
+---
+
+## 🛠️ Tech Stack
+
+| Language | Tools |
+|----------|-------|
+| Python   | VS Code |
+
+*(Will be updated as new projects are added)*
+
+---
+
+## 📌 Note
+
+This repository documents my full internship journey at DecodeLabs.  
+Every project, every bug, every fix — all here.  
+*Because you learn to code by coding.* 
